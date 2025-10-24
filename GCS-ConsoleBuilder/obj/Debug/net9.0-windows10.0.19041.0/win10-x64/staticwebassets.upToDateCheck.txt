@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder\wwwroot\app.css
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder\wwwroot\index.html

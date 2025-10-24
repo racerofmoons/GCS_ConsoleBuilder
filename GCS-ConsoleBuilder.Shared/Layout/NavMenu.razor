@@ -1,0 +1,47 @@
+﻿@inject GCS_ConsoleBuilder.Shared.Services.SaveService SaveService
+@inject GCS_ConsoleBuilder.Shared.Services.ToastService ToastService
+<nav class="navbar navbar-dark bg-dark px-3 navbar-expand">
+
+    <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+            <NavLink class="nav-link" href="" Match="NavLinkMatch.All">Home</NavLink>
+        </li>
+        <li class="nav-item">
+            <NavLink class="nav-link" href="console">Console</NavLink>
+        </li>
+        <li class="nav-item">
+            <NavLink class="nav-link" href="handheld">Handheld</NavLink>
+        </li>
+    </ul>
+    <button class="btn btn-sm btn-outline-light ms-auto" @onclick="ToggleTheme">
+        @if (isDark)
+        {
+            <span>☀️ Light</span>
+        }
+        else
+        {
+            <span>🌙 Dark</span>
+        }
+    </button>
+
+</nav>
+
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        isDark = SaveService.CurrentSave.Settings.Mode == "dark";
+        await JS.InvokeVoidAsync("toggleDarkMode", isDark);
+    }
+    private bool isDark;
+
+    private async Task ToggleTheme()
+    {
+        isDark = !isDark;
+        await JS.InvokeVoidAsync("toggleDarkMode", isDark);
+        SaveService.CurrentSave.Settings.Mode = isDark ? "dark" : "light";
+        await SaveService.SaveToFileAsync(); 
+        ToastService.ShowToast("Preference Updated!");
+    }
+
+    [Inject] private IJSRuntime JS { get; set; } = default!;
+}

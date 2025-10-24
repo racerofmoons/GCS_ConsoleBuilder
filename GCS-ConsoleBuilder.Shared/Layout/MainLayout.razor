@@ -1,0 +1,51 @@
+﻿@inherits LayoutComponentBase
+@inject GCS_ConsoleBuilder.Shared.Services.SaveService SaveService
+@inject GCS_ConsoleBuilder.Shared.Services.ToastService ToastService
+
+
+
+<NavMenu />
+
+<div class="toast-container position-fixed top-0 start-50 translate-middle-x p-3" style="z-index: 1100;">
+    @if (!string.IsNullOrEmpty(toastMessage))
+    {
+        <div class="toast show align-items-center text-bg-success border-0" role="alert">
+            <div class="d-flex">
+                <div class="toast-body">
+                    @((MarkupString)toastMessage)
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<main class="container-fluid mt-3">
+    @Body
+</main>
+
+@code {
+    private string? toastMessage;
+
+    protected override void OnInitialized()
+    {
+        ToastService.OnShow += ShowToast;
+        SaveService.OnLoadErrors += errors =>
+        {
+            var msg = string.Join("; ", errors.Take(3));
+            ToastService.ShowToast($"Save load error: {msg}");
+        };
+    }
+
+
+    private void ShowToast(string message)
+    {
+        toastMessage = message;
+        StateHasChanged();
+
+        _ = Task.Delay(5000).ContinueWith(_ =>
+        {
+            toastMessage = null;
+            InvokeAsync(StateHasChanged);
+        });
+    }
+}

@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder\\obj\\Debug\\net9.0-ios\\iossimulator-x64\\scopedcss\\bundle\\GCS-ConsoleBuilder.styles.css",
+      "PackagePath": "staticwebassets\\GCS-ConsoleBuilder.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.GCS-ConsoleBuilder.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.GCS-ConsoleBuilder.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.build.GCS-ConsoleBuilder.props",
+      "PackagePath": "build\\GCS-ConsoleBuilder.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildMultiTargeting.GCS-ConsoleBuilder.props",
+      "PackagePath": "buildMultiTargeting\\GCS-ConsoleBuilder.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-ios\\iossimulator-x64\\staticwebassets\\msbuild.buildTransitive.GCS-ConsoleBuilder.props",
+      "PackagePath": "buildTransitive\\GCS-ConsoleBuilder.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

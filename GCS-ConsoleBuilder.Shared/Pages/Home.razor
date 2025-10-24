@@ -1,0 +1,219 @@
+﻿@page "/"
+
+@using GCS_ConsoleBuilder.Shared.Models
+@using GCS_ConsoleBuilder.Shared.Services
+@inject SaveService saveService
+
+<PageTitle>Home</PageTitle>
+
+<h2>Saved Builds</h2>
+
+<div class="container-fluid">
+    <div class="row">
+        <!-- Left Column: Saved Consoles/Handhelds -->
+        <div class="col-md-6">
+
+            <!-- Tab Buttons -->
+            <div class="d-flex">
+                <button class="btn tab-button @(activeTab == "consoles" ? "btn-primary" : "btn-outline-primary") flex-fill rounded-0"
+                        @onclick=@(() => SetTab("consoles"))>
+                    Consoles
+                </button>
+
+                <button class="btn tab-button @(activeTab == "handhelds" ? "btn-primary" : "btn-outline-primary") flex-fill rounded-0"
+                        @onclick=@(() => SetTab("handhelds"))>
+                    Handhelds
+                </button>
+            </div>
+
+            <!-- Frame for saved items -->
+            <div class="frame-container p-3" style="min-height: 300px;">
+                @if (activeTab == "consoles")
+                {
+                    var consoles = saveService.CurrentSave.Favorites
+                    .Where(f => f.Type == "console")
+                    .ToList();
+
+                    if (consoles.Count == 0)
+                    {
+                        <div>Your saved consoles will appear here</div>
+                    }
+                    else
+                    {
+                        <ul class="list-group">
+                            @foreach (var fav in consoles)
+                            {
+                                <li class="list-group-item selectable-row"
+                                    @onclick="() => SelectFavorite(fav)">
+                                    @FormatFavoriteLabel(fav)
+                                </li>
+                            }
+                        </ul>
+                    }
+                }
+                else if (activeTab == "handhelds")
+                {
+                    var handhelds = saveService.CurrentSave.Favorites
+                    .Where(f => f.Type == "handheld")
+                    .ToList();
+
+                    if (handhelds.Count == 0)
+                    {
+                        <div>Your saved handhelds will appear here</div>
+                    }
+                    else
+                    {
+                        <ul class="list-group">
+                            @foreach (var fav in handhelds)
+                            {
+                                <li class="list-group-item selectable-row"
+                                    @onclick="() => SelectFavorite(fav)">
+                                    <strong>@fav.Cpu</strong> | @fav.Memory | @fav.Cartridge | @fav.Screen
+                                </li>
+                            }
+                        </ul>
+                    }
+                }
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card" style="max-width: 100%; width: 100%">
+                <div class="card-header">Console Properties</div>
+                <div class="card-body">
+                    @if (selectedFavorite == null)
+                    {
+                        <div>Select a saved build to view its details</div>
+                    }
+                    else
+                    {
+                        <div class="row mb-3">
+                            <div class="col">
+                                <span class="badge badge-console fs-5">
+                                    @selectedFavorite.Name.Replace("_", " ")
+                                </span>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col"><strong>Compute </strong>@GetCompute(selectedFavorite)</div>
+                            <div class="col"><strong>Generation </strong>@GetGeneration(selectedFavorite)</div>
+                        </div>
+                        <div class="row">
+                            <div class="col"><strong>Graphics </strong>@GetGraphics(selectedFavorite)</div>
+                            <div class="col"><strong>Unlock Cost </strong>@ComponentLogic.FormatAsK(GetUnlock(selectedFavorite))</div>
+                        </div>
+                        <div class="row">
+                            <div class="col">
+                                <strong>
+                                    @ComponentLogic.FormatOnline(
+                                    components.FirstOrDefault(c => c.name == selectedFavorite.Cpu))
+                            </strong>
+                        </div>
+                        <div class="col"><strong>Development </strong>@ComponentLogic.FormatAsK(GetDevelopment(selectedFavorite))</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>Available </strong>@GetReleaseDate(selectedFavorite)</div>
+                        <div class="col"><strong>Manf. Cost </strong>@ComponentLogic.FormatAsK(GetManfCost(selectedFavorite))</div>
+                    </div>
+
+                    <hr />
+
+                    <!-- Component list -->
+                    <div class="row">
+                        <div class="col"><strong>CPU:</strong> @selectedFavorite.Cpu</div>
+                        <div class="col"><strong>Memory:</strong> @selectedFavorite.Memory</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>GPU:</strong> @selectedFavorite.Gpu</div>
+                        <div class="col"><strong>Cartridge:</strong> @selectedFavorite.Cartridge</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>Storage:</strong> @selectedFavorite.Storage</div>
+                        <div class="col"><strong>Case:</strong> @selectedFavorite.Case</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>Controller:</strong> @selectedFavorite.Controller</div>
+                        <div class="col"><strong>Screen:</strong> @selectedFavorite.Screen</div>
+                    </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<br>
+<small>Game City Studio and all associated content and intellectual property is owned of Binogure. This app was developed with permission from and data provided by the legendary Xavier at Binogure. They have my thanks.</small>
+@code {
+    List<Component> components = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        components = await ComponentLoader.LoadAsync();
+    }
+    private string activeTab = "consoles"; // default
+    private Favorite? selectedFavorite;
+
+    private void SetTab(string tab)
+    {
+        activeTab = tab;
+        selectedFavorite = null;
+    }
+
+    private void SelectFavorite(Favorite fav)
+    {
+        selectedFavorite = fav;
+    }
+    private MarkupString FormatFavoriteLabel(Favorite fav)
+    {
+        var cpu = GetCpuComponent(fav);
+        var dict = BuildDict(fav);
+
+        int compute = ComponentLogic.TotalCompute(dict);
+        int graphics = ComponentLogic.TotalGraphics(dict);
+        int generation = dict.Values.Max(c => c.generation);
+        var releaseDate = dict.Values
+            .Where(c => c.type != "None")
+            .Select(c => c.release_date)
+            .OrderByDescending(d => d.year).ThenByDescending(d => d.month)
+            .FirstOrDefault();
+        string dateStr = ComponentLogic.FormatDate(releaseDate);
+        var onlineTag = ComponentLogic.FormatOnline(cpu);
+        var displayName = string.IsNullOrWhiteSpace(fav.Name) ? "" : fav.Name.Replace("_", " ");
+        var html = $"Gen {generation} | {dateStr} | CPU {compute} | GPU {graphics} | {onlineTag.Value} | {displayName}";
+        return new MarkupString(html);
+    }
+
+    private Dictionary<string, Component> BuildDict(Favorite fav)
+    {
+        return new Dictionary<string, Component>
+        {
+            ["CPU"] = components.FirstOrDefault(c => c.name == fav.Cpu) ?? ComponentLogic.EmptyComponent,
+            ["Memory"] = components.FirstOrDefault(c => c.name == fav.Memory) ?? ComponentLogic.EmptyComponent,
+            ["GPU"] = components.FirstOrDefault(c => c.name == fav.Gpu) ?? ComponentLogic.EmptyComponent,
+            ["Cartridge"] = components.FirstOrDefault(c => c.name == fav.Cartridge) ?? ComponentLogic.EmptyComponent,
+            ["Storage"] = components.FirstOrDefault(c => c.name == fav.Storage) ?? ComponentLogic.EmptyComponent,
+            ["Case"] = components.FirstOrDefault(c => c.name == fav.Case) ?? ComponentLogic.EmptyComponent,
+            ["Controller"] = components.FirstOrDefault(c => c.name == fav.Controller) ?? ComponentLogic.EmptyComponent,
+            ["Screen"] = components.FirstOrDefault(c => c.name == fav.Screen) ?? ComponentLogic.EmptyComponent
+        };
+    }
+    private Component? GetCpuComponent(Favorite fav) =>
+    components.FirstOrDefault(c => c.name == fav.Cpu);
+
+    private int GetCompute(Favorite fav) => ComponentLogic.TotalCompute(BuildDict(fav));
+    private int GetGraphics(Favorite fav) => ComponentLogic.TotalGraphics(BuildDict(fav));
+    private int GetUnlock(Favorite fav) => ComponentLogic.TotalUnlockCost(BuildDict(fav));
+    private int GetDevelopment(Favorite fav) => ComponentLogic.TotalDevelopment(BuildDict(fav));
+    private int GetManfCost(Favorite fav) => ComponentLogic.TotalManfCost(BuildDict(fav));
+    private int GetGeneration(Favorite fav) => BuildDict(fav).Values.Max(c => c.generation);
+    private string GetReleaseDate(Favorite fav)
+    {
+        var date = BuildDict(fav).Values
+            .Where(c => c.type != "None")
+            .Select(c => c.release_date)
+            .OrderByDescending(d => d.year).ThenByDescending(d => d.month)
+            .FirstOrDefault();
+        return ComponentLogic.FormatDate(date);
+    }
+
+}

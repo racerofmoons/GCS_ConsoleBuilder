@@ -1,0 +1,2278 @@
+[
+  {
+  "name" : "Capture Console",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 32,
+  "required_points" : 120,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 1,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Mill Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 1980,
+    "month" : 4
+  },
+  "unlock_costs" : 27500,
+  "making_costs" : 35,
+  "required_points" : 7500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Avenue Console",
+  "online" : false,
+  "release_date" : {
+    "year" : 1980,
+    "month" : 6
+  },
+  "unlock_costs" : 42000,
+  "making_costs" : 27,
+  "required_points" : 1500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Source Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 25000,
+  "making_costs" : 120,
+  "required_points" : 300,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Carousel Console",
+  "online" : false,
+  "release_date" : {
+    "year" : 1985,
+    "month" : 6
+  },
+  "unlock_costs" : 32500,
+  "making_costs" : 50,
+  "required_points" : 5000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Tribe Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 1986,
+    "month" : 1
+  },
+  "unlock_costs" : 56000,
+  "making_costs" : 100,
+  "required_points" : 6000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Patch Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 1988,
+    "month" : 10
+  },
+  "unlock_costs" : 32000,
+  "making_costs" : 95,
+  "required_points" : 500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Gilded Console",
+  "online" : false,
+  "release_date" : {
+    "year" : 1989,
+    "month" : 5
+  },
+  "unlock_costs" : 75000,
+  "making_costs" : 45,
+  "required_points" : 12000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Market Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 1990,
+    "month" : 2
+  },
+  "unlock_costs" : 150000,
+  "making_costs" : 100,
+  "required_points" : 6500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Boxella",
+  "online" : false,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 5
+  },
+  "unlock_costs" : 173900,
+  "making_costs" : 45,
+  "required_points" : 3900,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Boxbia",
+  "online" : false,
+  "release_date" : {
+    "year" : 1994,
+    "month" : 3
+  },
+  "unlock_costs" : 10000,
+  "making_costs" : 150,
+  "required_points" : 3200,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Tested Box",
+  "online" : false,
+  "release_date" : {
+    "year" : 2003,
+    "month" : 2
+  },
+  "unlock_costs" : 32000,
+  "making_costs" : 45,
+  "required_points" : 1500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Stone Console",
+  "online" : false,
+  "release_date" : {
+    "year" : 2010,
+    "month" : 10
+  },
+  "unlock_costs" : 50000,
+  "making_costs" : 50,
+  "required_points" : 5000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Olvalta",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 8695,
+  "making_costs" : 2,
+  "required_points" : 869,
+  "gpu" : 0,
+  "cpu" : 1,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "Cartridge"
+}, {
+  "name" : "Nerota",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 8695,
+  "making_costs" : 2,
+  "required_points" : 869,
+  "gpu" : 0,
+  "cpu" : 1,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "Cartridge"
+}, {
+  "name" : "Trigger",
+  "online" : false,
+  "release_date" : {
+    "year" : 1978,
+    "month" : 1
+  },
+  "unlock_costs" : 29413,
+  "making_costs" : 6,
+  "required_points" : 2941,
+  "gpu" : 1,
+  "cpu" : 2,
+  "generation" : 1,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "K7",
+  "online" : false,
+  "release_date" : {
+    "year" : 1982,
+    "month" : 7
+  },
+  "unlock_costs" : 17390,
+  "making_costs" : 4,
+  "required_points" : 1739,
+  "gpu" : 0,
+  "cpu" : 2,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "ScrapRecorder",
+  "online" : false,
+  "release_date" : {
+    "year" : 1983,
+    "month" : 2
+  },
+  "unlock_costs" : 38108,
+  "making_costs" : 8,
+  "required_points" : 3810,
+  "gpu" : 1,
+  "cpu" : 3,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "PodCartridge",
+  "online" : false,
+  "release_date" : {
+    "year" : 1975,
+    "month" : 1
+  },
+  "unlock_costs" : 58826,
+  "making_costs" : 12,
+  "required_points" : 5882,
+  "gpu" : 2,
+  "cpu" : 4,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "PocketFlix",
+  "online" : false,
+  "release_date" : {
+    "year" : 1984,
+    "month" : 6
+  },
+  "unlock_costs" : 41436,
+  "making_costs" : 8,
+  "required_points" : 4143,
+  "gpu" : 2,
+  "cpu" : 2,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Cartridge"
+}, {
+  "name" : "MicroGame",
+  "online" : false,
+  "release_date" : {
+    "year" : 1986,
+    "month" : 4
+  },
+  "unlock_costs" : 58826,
+  "making_costs" : 12,
+  "required_points" : 5882,
+  "gpu" : 2,
+  "cpu" : 4,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "Beads",
+  "online" : false,
+  "release_date" : {
+    "year" : 1987,
+    "month" : 7
+  },
+  "unlock_costs" : 67521,
+  "making_costs" : 14,
+  "required_points" : 6752,
+  "gpu" : 2,
+  "cpu" : 5,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "Coinomart",
+  "online" : false,
+  "release_date" : {
+    "year" : 1988,
+    "month" : 11
+  },
+  "unlock_costs" : 58826,
+  "making_costs" : 12,
+  "required_points" : 5882,
+  "gpu" : 2,
+  "cpu" : 4,
+  "generation" : 4,
+  "compatibility" : 1,
+  "type" : "Cartridge"
+}, {
+  "name" : "Innodrive",
+  "online" : false,
+  "release_date" : {
+    "year" : 1992,
+    "month" : 3
+  },
+  "unlock_costs" : 84911,
+  "making_costs" : 18,
+  "required_points" : 8491,
+  "gpu" : 2,
+  "cpu" : 7,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "Diamar",
+  "online" : false,
+  "release_date" : {
+    "year" : 1993,
+    "month" : 2
+  },
+  "unlock_costs" : 93606,
+  "making_costs" : 20,
+  "required_points" : 9360,
+  "gpu" : 2,
+  "cpu" : 8,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "kCart",
+  "online" : false,
+  "release_date" : {
+    "year" : 1985,
+    "month" : 1
+  },
+  "unlock_costs" : 135042,
+  "making_costs" : 28,
+  "required_points" : 13504,
+  "gpu" : 4,
+  "cpu" : 10,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "SparePart",
+  "online" : false,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 3
+  },
+  "unlock_costs" : 64193,
+  "making_costs" : 14,
+  "required_points" : 6419,
+  "gpu" : 1,
+  "cpu" : 6,
+  "generation" : 5,
+  "compatibility" : 1,
+  "type" : "Cartridge"
+}, {
+  "name" : "Occhi",
+  "online" : false,
+  "release_date" : {
+    "year" : 1999,
+    "month" : 1
+  },
+  "unlock_costs" : 217914,
+  "making_costs" : 28,
+  "required_points" : 21791,
+  "gpu" : 8,
+  "cpu" : 14,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Cartridge"
+}, {
+  "name" : "Aperio",
+  "online" : false,
+  "release_date" : {
+    "year" : 2001,
+    "month" : 2
+  },
+  "unlock_costs" : 135042,
+  "making_costs" : 28,
+  "required_points" : 13504,
+  "gpu" : 4,
+  "cpu" : 10,
+  "generation" : 6,
+  "compatibility" : 1,
+  "type" : "Cartridge"
+}, {
+  "name" : "CADD",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 350,
+  "making_costs" : 5,
+  "required_points" : 25,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 1,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Pyxon",
+  "online" : false,
+  "release_date" : {
+    "year" : 1982,
+    "month" : 3
+  },
+  "unlock_costs" : 500,
+  "making_costs" : 4,
+  "required_points" : 60,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Wombat",
+  "online" : false,
+  "release_date" : {
+    "year" : 1983,
+    "month" : 4
+  },
+  "unlock_costs" : 950,
+  "making_costs" : 6,
+  "required_points" : 95,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "PadPilot",
+  "online" : false,
+  "release_date" : {
+    "year" : 1988,
+    "month" : 1
+  },
+  "unlock_costs" : 450,
+  "making_costs" : 5,
+  "required_points" : 75,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "VibeSport",
+  "online" : false,
+  "release_date" : {
+    "year" : 1989,
+    "month" : 2
+  },
+  "unlock_costs" : 650,
+  "making_costs" : 7,
+  "required_points" : 50,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Gluid",
+  "online" : false,
+  "release_date" : {
+    "year" : 1992,
+    "month" : 1
+  },
+  "unlock_costs" : 1000,
+  "making_costs" : 10,
+  "required_points" : 75,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Compitra",
+  "online" : false,
+  "release_date" : {
+    "year" : 1993,
+    "month" : 5
+  },
+  "unlock_costs" : 12000,
+  "making_costs" : 12,
+  "required_points" : 120,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Synth",
+  "online" : false,
+  "release_date" : {
+    "year" : 1994,
+    "month" : 4
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 6,
+  "required_points" : 150,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "PadPad",
+  "online" : false,
+  "release_date" : {
+    "year" : 1995,
+    "month" : 9
+  },
+  "unlock_costs" : 27000,
+  "making_costs" : 10,
+  "required_points" : 270,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Swipe",
+  "online" : false,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 1
+  },
+  "unlock_costs" : 35000,
+  "making_costs" : 25,
+  "required_points" : 500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Hockey",
+  "online" : false,
+  "release_date" : {
+    "year" : 1999,
+    "month" : 3
+  },
+  "unlock_costs" : 24000,
+  "making_costs" : 8,
+  "required_points" : 240,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Gizmo",
+  "online" : false,
+  "release_date" : {
+    "year" : 2000,
+    "month" : 8
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 8,
+  "required_points" : 150,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "TouchPlay",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 3
+  },
+  "unlock_costs" : 24000,
+  "making_costs" : 15,
+  "required_points" : 600,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "FablePad",
+  "online" : false,
+  "release_date" : {
+    "year" : 2006,
+    "month" : 2
+  },
+  "unlock_costs" : 51000,
+  "making_costs" : 8,
+  "required_points" : 510,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Munchies",
+  "online" : false,
+  "release_date" : {
+    "year" : 2005,
+    "month" : 4
+  },
+  "unlock_costs" : 32000,
+  "making_costs" : 10,
+  "required_points" : 320,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "PlayPad",
+  "online" : false,
+  "release_date" : {
+    "year" : 2010,
+    "month" : 2
+  },
+  "unlock_costs" : 24000,
+  "making_costs" : 18,
+  "required_points" : 530,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Compulogiq",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 3
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 8,
+  "required_points" : 256,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Joytronic",
+  "online" : false,
+  "release_date" : {
+    "year" : 2016,
+    "month" : 6
+  },
+  "unlock_costs" : 24000,
+  "making_costs" : 19,
+  "required_points" : 240,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Gamestar",
+  "online" : false,
+  "release_date" : {
+    "year" : 2015,
+    "month" : 10
+  },
+  "unlock_costs" : 50000,
+  "making_costs" : 8,
+  "required_points" : 1500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "PadHero",
+  "online" : false,
+  "release_date" : {
+    "year" : 2018,
+    "month" : 5
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 7,
+  "required_points" : 650,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Controller"
+}, {
+  "name" : "Mega 2 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 43475,
+  "making_costs" : 5,
+  "required_points" : 4347,
+  "gpu" : 0,
+  "cpu" : 5,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Genius 1 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 26085,
+  "making_costs" : 3,
+  "required_points" : 2608,
+  "gpu" : 0,
+  "cpu" : 3,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Pipo 3.5 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1983,
+    "month" : 6
+  },
+  "unlock_costs" : 86950,
+  "making_costs" : 6,
+  "required_points" : 8695,
+  "gpu" : 0,
+  "cpu" : 10,
+  "generation" : 3,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Holo 2 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1982,
+    "month" : 6
+  },
+  "unlock_costs" : 52170,
+  "making_costs" : 6,
+  "required_points" : 5217,
+  "gpu" : 0,
+  "cpu" : 6,
+  "generation" : 3,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Shuffle 4 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1985,
+    "month" : 10
+  },
+  "unlock_costs" : 173900,
+  "making_costs" : 20,
+  "required_points" : 17390,
+  "gpu" : 0,
+  "cpu" : 20,
+  "generation" : 4,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Bix 10 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1989,
+    "month" : 3
+  },
+  "unlock_costs" : 191290,
+  "making_costs" : 22,
+  "required_points" : 19129,
+  "gpu" : 0,
+  "cpu" : 22,
+  "generation" : 5,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Smart 32 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1990,
+    "month" : 5
+  },
+  "unlock_costs" : 226070,
+  "making_costs" : 26,
+  "required_points" : 22607,
+  "gpu" : 0,
+  "cpu" : 26,
+  "generation" : 5,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Jaded 75 Mhz",
+  "online" : true,
+  "online_attachment_rate" : 0.15,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 4
+  },
+  "unlock_costs" : 173900,
+  "making_costs" : 20,
+  "required_points" : 17390,
+  "gpu" : 0,
+  "cpu" : 20,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Trek 150 Mhz",
+  "online" : true,
+  "online_attachment_rate" : 0.15,
+  "release_date" : {
+    "year" : 1998,
+    "month" : 10
+  },
+  "unlock_costs" : 208680,
+  "making_costs" : 24,
+  "required_points" : 20868,
+  "gpu" : 0,
+  "cpu" : 24,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Alpine 220 Mhz",
+  "online" : true,
+  "online_attachment_rate" : 0.15,
+  "release_date" : {
+    "year" : 1999,
+    "month" : 2
+  },
+  "unlock_costs" : 243460,
+  "making_costs" : 28,
+  "required_points" : 24346,
+  "gpu" : 0,
+  "cpu" : 28,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Quat 500 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2002,
+    "month" : 3
+  },
+  "unlock_costs" : 286935,
+  "making_costs" : 33,
+  "required_points" : 28693,
+  "gpu" : 0,
+  "cpu" : 33,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Rich 550 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 5
+  },
+  "unlock_costs" : 313020,
+  "making_costs" : 36,
+  "required_points" : 31302,
+  "gpu" : 0,
+  "cpu" : 36,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "City 1 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.45,
+  "release_date" : {
+    "year" : 2006,
+    "month" : 7
+  },
+  "unlock_costs" : 417360,
+  "making_costs" : 48,
+  "required_points" : 41736,
+  "gpu" : 0,
+  "cpu" : 48,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Energise 1.5 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.75,
+  "release_date" : {
+    "year" : 2008,
+    "month" : 1
+  },
+  "unlock_costs" : 443445,
+  "making_costs" : 51,
+  "required_points" : 44344,
+  "gpu" : 0,
+  "cpu" : 51,
+  "generation" : 8,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Spicy 1.8 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.85,
+  "release_date" : {
+    "year" : 2009,
+    "month" : 7
+  },
+  "unlock_costs" : 486920,
+  "making_costs" : 56,
+  "required_points" : 48692,
+  "gpu" : 0,
+  "cpu" : 56,
+  "generation" : 8,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Rescue 3.5 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.95,
+  "release_date" : {
+    "year" : 2012,
+    "month" : 6
+  },
+  "unlock_costs" : 530395,
+  "making_costs" : 61,
+  "required_points" : 53039,
+  "gpu" : 0,
+  "cpu" : 61,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Paper 2x 2Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.95,
+  "release_date" : {
+    "year" : 2014,
+    "month" : 4
+  },
+  "unlock_costs" : 582565,
+  "making_costs" : 67,
+  "required_points" : 58256,
+  "gpu" : 0,
+  "cpu" : 67,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Doink 4x 2.5 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.95,
+  "release_date" : {
+    "year" : 2015,
+    "month" : 7
+  },
+  "unlock_costs" : 608650,
+  "making_costs" : 70,
+  "required_points" : 60865,
+  "gpu" : 0,
+  "cpu" : 70,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Thunder 16x 3.0 Ghz",
+  "online" : true,
+  "online_attachment_rate" : 0.95,
+  "release_date" : {
+    "year" : 2020,
+    "month" : 6
+  },
+  "unlock_costs" : 678210,
+  "making_costs" : 78,
+  "required_points" : 67821,
+  "gpu" : 0,
+  "cpu" : 78,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "CPU"
+}, {
+  "name" : "Owl 4 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1987,
+    "month" : 9
+  },
+  "unlock_costs" : 96184,
+  "making_costs" : 8,
+  "required_points" : 9618,
+  "gpu" : 8,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Melody 12 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1989,
+    "month" : 6
+  },
+  "unlock_costs" : 120230,
+  "making_costs" : 10,
+  "required_points" : 12023,
+  "gpu" : 10,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Blood 32 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1991,
+    "month" : 8
+  },
+  "unlock_costs" : 336644,
+  "making_costs" : 28,
+  "required_points" : 33664,
+  "gpu" : 28,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Live 32 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 8
+  },
+  "unlock_costs" : 288552,
+  "making_costs" : 26,
+  "required_points" : 28855,
+  "gpu" : 26,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Just 175 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 1998,
+    "month" : 11
+  },
+  "unlock_costs" : 384736,
+  "making_costs" : 32,
+  "required_points" : 38473,
+  "gpu" : 32,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Silhouette 350 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2002,
+    "month" : 5
+  },
+  "unlock_costs" : 504966,
+  "making_costs" : 42,
+  "required_points" : 50496,
+  "gpu" : 42,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Network 800 Mhz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 11
+  },
+  "unlock_costs" : 745426,
+  "making_costs" : 62,
+  "required_points" : 74542,
+  "gpu" : 62,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Joyride 1 Ghz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2009,
+    "month" : 5
+  },
+  "unlock_costs" : 769472,
+  "making_costs" : 64,
+  "required_points" : 76947,
+  "gpu" : 64,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Cuts 1.33 Ghz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2009,
+    "month" : 11
+  },
+  "unlock_costs" : 817564,
+  "making_costs" : 68,
+  "required_points" : 81756,
+  "gpu" : 68,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Market 2.5 Ghz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 10
+  },
+  "unlock_costs" : 841610,
+  "making_costs" : 70,
+  "required_points" : 84161,
+  "gpu" : 70,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Ark 3 Ghz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2015,
+    "month" : 6
+  },
+  "unlock_costs" : 865656,
+  "making_costs" : 72,
+  "required_points" : 86565,
+  "gpu" : 72,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Ark 4.5 Ghz",
+  "online" : false,
+  "release_date" : {
+    "year" : 2018,
+    "month" : 6
+  },
+  "unlock_costs" : 1009932,
+  "making_costs" : 84,
+  "required_points" : 100993,
+  "gpu" : 84,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "GPU"
+}, {
+  "name" : "Value 2 Kb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 8695,
+  "making_costs" : 4,
+  "required_points" : 173,
+  "gpu" : 0,
+  "cpu" : 1,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Frontier 8 Kb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1980,
+    "month" : 5
+  },
+  "unlock_costs" : 29413,
+  "making_costs" : 8,
+  "required_points" : 588,
+  "gpu" : 1,
+  "cpu" : 2,
+  "generation" : 1,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Priceless 32 Kb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1983,
+    "month" : 1
+  },
+  "unlock_costs" : 58826,
+  "making_costs" : 16,
+  "required_points" : 1176,
+  "gpu" : 2,
+  "cpu" : 4,
+  "generation" : 3,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Move 128 Kb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1985,
+    "month" : 4
+  },
+  "unlock_costs" : 76216,
+  "making_costs" : 24,
+  "required_points" : 1524,
+  "gpu" : 2,
+  "cpu" : 6,
+  "generation" : 4,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Pathfindr 1 Mb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1990,
+    "month" : 9
+  },
+  "unlock_costs" : 105629,
+  "making_costs" : 32,
+  "required_points" : 2112,
+  "gpu" : 3,
+  "cpu" : 8,
+  "generation" : 5,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Eternal 64 Mb",
+  "online" : false,
+  "release_date" : {
+    "year" : 1997,
+    "month" : 2
+  },
+  "unlock_costs" : 135042,
+  "making_costs" : 48,
+  "required_points" : 2700,
+  "gpu" : 4,
+  "cpu" : 10,
+  "generation" : 6,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Recover 2 gb",
+  "online" : false,
+  "release_date" : {
+    "year" : 2002,
+    "month" : 10
+  },
+  "unlock_costs" : 322254,
+  "making_costs" : 64,
+  "required_points" : 6445,
+  "gpu" : 8,
+  "cpu" : 26,
+  "generation" : 7,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Blast 256 Gb",
+  "online" : false,
+  "release_date" : {
+    "year" : 2008,
+    "month" : 10
+  },
+  "unlock_costs" : 609728,
+  "making_costs" : 96,
+  "required_points" : 12194,
+  "gpu" : 16,
+  "cpu" : 48,
+  "generation" : 8,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Exciting 1 Tb",
+  "online" : false,
+  "release_date" : {
+    "year" : 2015,
+    "month" : 1
+  },
+  "unlock_costs" : 810252,
+  "making_costs" : 128,
+  "required_points" : 16205,
+  "gpu" : 24,
+  "cpu" : 60,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Challenger 4 Tb",
+  "online" : false,
+  "release_date" : {
+    "year" : 2022,
+    "month" : 1
+  },
+  "unlock_costs" : 1024088,
+  "making_costs" : 416,
+  "required_points" : 20481,
+  "gpu" : 36,
+  "cpu" : 68,
+  "generation" : 9,
+  "compatibility" : 0,
+  "type" : "Memory"
+}, {
+  "name" : "Ware 1 Bit",
+  "online" : false,
+  "release_date" : {
+    "year" : 1970,
+    "month" : 1
+  },
+  "unlock_costs" : 12023,
+  "making_costs" : 8,
+  "required_points" : 480,
+  "gpu" : 1,
+  "cpu" : 0,
+  "generation" : 1,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Domain 4 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 1983,
+    "month" : 7
+  },
+  "unlock_costs" : 24046,
+  "making_costs" : 17,
+  "required_points" : 961,
+  "gpu" : 2,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Mach 8 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 1987,
+    "month" : 2
+  },
+  "unlock_costs" : 48092,
+  "making_costs" : 34,
+  "required_points" : 1923,
+  "gpu" : 4,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Rubicon 12 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 1989,
+    "month" : 1
+  },
+  "unlock_costs" : 72138,
+  "making_costs" : 60,
+  "required_points" : 2885,
+  "gpu" : 6,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Wise 16 Bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 1994,
+    "month" : 8
+  },
+  "unlock_costs" : 96184,
+  "making_costs" : 80,
+  "required_points" : 3847,
+  "gpu" : 8,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Connect 24 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 2000,
+    "month" : 1
+  },
+  "unlock_costs" : 120230,
+  "making_costs" : 100,
+  "required_points" : 4809,
+  "gpu" : 10,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Arclight 32 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 2005,
+    "month" : 6
+  },
+  "unlock_costs" : 144276,
+  "making_costs" : 120,
+  "required_points" : 5771,
+  "gpu" : 12,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Control 64 bits",
+  "online" : false,
+  "release_date" : {
+    "year" : 2012,
+    "month" : 7
+  },
+  "unlock_costs" : 168322,
+  "making_costs" : 140,
+  "required_points" : 6732,
+  "gpu" : 14,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 1,
+  "type" : "Screen"
+}, {
+  "name" : "Backbone 250 Gb SATA II",
+  "online" : false,
+  "release_date" : {
+    "year" : 2005,
+    "month" : 9
+  },
+  "unlock_costs" : 17390,
+  "making_costs" : 17,
+  "required_points" : 695,
+  "gpu" : 0,
+  "cpu" : 4,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Storage"
+}, {
+  "name" : "Drag 120 Gb SATA II",
+  "online" : false,
+  "release_date" : {
+    "year" : 2006,
+    "month" : 9
+  },
+  "unlock_costs" : 19390,
+  "making_costs" : 21,
+  "required_points" : 775,
+  "gpu" : 0,
+  "cpu" : 4,
+  "generation" : 7,
+  "compatibility" : 1,
+  "type" : "Storage"
+}, {
+  "name" : "Citron 500 Gb SATA III",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 5
+  },
+  "unlock_costs" : 34780,
+  "making_costs" : 34,
+  "required_points" : 1391,
+  "gpu" : 0,
+  "cpu" : 6,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Storage"
+}, {
+  "name" : "Bridge 512 Gb SATA III",
+  "online" : false,
+  "release_date" : {
+    "year" : 2012,
+    "month" : 9
+  },
+  "unlock_costs" : 38780,
+  "making_costs" : 42,
+  "required_points" : 1551,
+  "gpu" : 0,
+  "cpu" : 6,
+  "generation" : 8,
+  "compatibility" : 1,
+  "type" : "Storage"
+}, {
+  "name" : "Active 2 Tb NVMe",
+  "online" : false,
+  "release_date" : {
+    "year" : 2020,
+    "month" : 11
+  },
+  "unlock_costs" : 69560,
+  "making_costs" : 68,
+  "required_points" : 2782,
+  "gpu" : 0,
+  "cpu" : 8,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Storage"
+}, {
+  "name" : "Amaze 1 Tb NVMe",
+  "online" : false,
+  "release_date" : {
+    "year" : 2022,
+    "month" : 6
+  },
+  "unlock_costs" : 77560,
+  "making_costs" : 84,
+  "required_points" : 3102,
+  "gpu" : 0,
+  "cpu" : 8,
+  "generation" : 9,
+  "compatibility" : 1,
+  "type" : "Storage"
+}, {
+  "name" : "Mystic 16 Tb NVMe",
+  "online" : false,
+  "release_date" : {
+    "year" : 2022,
+    "month" : 11
+  },
+  "unlock_costs" : 104340,
+  "making_costs" : 102,
+  "required_points" : 4173,
+  "gpu" : 0,
+  "cpu" : 12,
+  "generation" : 9,
+  "compatibility" : 1,
+  "type" : "Storage"
+}, {
+  "name" : "Active 64 Tb NVMe",
+  "online" : false,
+  "release_date" : {
+    "year" : 2021,
+    "month" : 11
+  },
+  "unlock_costs" : 135730,
+  "making_costs" : 147,
+  "required_points" : 5429,
+  "gpu" : 0,
+  "cpu" : 14,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Storage"
+}, {
+  "name" : "Vertex",
+  "online" : false,
+  "release_date" : {
+    "year" : 1979,
+    "month" : 9
+  },
+  "unlock_costs" : 12000,
+  "making_costs" : 32,
+  "required_points" : 1250,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Pintotron",
+  "online" : false,
+  "release_date" : {
+    "year" : 1979,
+    "month" : 11
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 41,
+  "required_points" : 1500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Leek",
+  "online" : false,
+  "release_date" : {
+    "year" : 1980,
+    "month" : 11
+  },
+  "unlock_costs" : 17000,
+  "making_costs" : 39,
+  "required_points" : 1600,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Hotate",
+  "online" : false,
+  "release_date" : {
+    "year" : 1981,
+    "month" : 3
+  },
+  "unlock_costs" : 15500,
+  "making_costs" : 35,
+  "required_points" : 1400,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Sektor",
+  "online" : false,
+  "release_date" : {
+    "year" : 1984,
+    "month" : 7
+  },
+  "unlock_costs" : 15250,
+  "making_costs" : 36,
+  "required_points" : 1600,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Kamate",
+  "online" : false,
+  "release_date" : {
+    "year" : 1985,
+    "month" : 0
+  },
+  "unlock_costs" : 16000,
+  "making_costs" : 36,
+  "required_points" : 3000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Beantookay",
+  "online" : false,
+  "release_date" : {
+    "year" : 1993,
+    "month" : 8
+  },
+  "unlock_costs" : 31000,
+  "making_costs" : 47,
+  "required_points" : 3900,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Beancast",
+  "online" : false,
+  "release_date" : {
+    "year" : 1994,
+    "month" : 4
+  },
+  "unlock_costs" : 28000,
+  "making_costs" : 45,
+  "required_points" : 3600,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Nightshade",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 7
+  },
+  "unlock_costs" : 51000,
+  "making_costs" : 50,
+  "required_points" : 5000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Atria",
+  "online" : false,
+  "release_date" : {
+    "year" : 2010,
+    "month" : 8
+  },
+  "unlock_costs" : 37000,
+  "making_costs" : 51,
+  "required_points" : 4200,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Lith",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 5
+  },
+  "unlock_costs" : 34000,
+  "making_costs" : 120,
+  "required_points" : 12000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Leek A9X",
+  "online" : false,
+  "release_date" : {
+    "year" : 2014,
+    "month" : 3
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 150,
+  "required_points" : 12000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Wave",
+  "online" : false,
+  "release_date" : {
+    "year" : 2014,
+    "month" : 2
+  },
+  "unlock_costs" : 23000,
+  "making_costs" : 160,
+  "required_points" : 12000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Lagonda",
+  "online" : false,
+  "release_date" : {
+    "year" : 1978,
+    "month" : 10
+  },
+  "unlock_costs" : 12500,
+  "making_costs" : 37,
+  "required_points" : 1550,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Iwashi",
+  "online" : false,
+  "release_date" : {
+    "year" : 1982,
+    "month" : 3
+  },
+  "unlock_costs" : 16000,
+  "making_costs" : 36,
+  "required_points" : 1500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Sarb",
+  "online" : false,
+  "release_date" : {
+    "year" : 2005,
+    "month" : 2
+  },
+  "unlock_costs" : 41000,
+  "making_costs" : 72,
+  "required_points" : 5200,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Chisel",
+  "online" : false,
+  "release_date" : {
+    "year" : 2015,
+    "month" : 5
+  },
+  "unlock_costs" : 42000,
+  "making_costs" : 165,
+  "required_points" : 13000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Ono-Sendai",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 9
+  },
+  "unlock_costs" : 39000,
+  "making_costs" : 55,
+  "required_points" : 5000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Banzo X",
+  "online" : false,
+  "release_date" : {
+    "year" : 2004,
+    "month" : 9
+  },
+  "unlock_costs" : 38000,
+  "making_costs" : 163,
+  "required_points" : 14000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Icon",
+  "online" : false,
+  "release_date" : {
+    "year" : 2000,
+    "month" : 4
+  },
+  "unlock_costs" : 40000,
+  "making_costs" : 48,
+  "required_points" : 3500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Rex",
+  "online" : false,
+  "release_date" : {
+    "year" : 2013,
+    "month" : 9
+  },
+  "unlock_costs" : 20000,
+  "making_costs" : 165,
+  "required_points" : 13500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 9,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Oris",
+  "online" : false,
+  "release_date" : {
+    "year" : 2013,
+    "month" : 1
+  },
+  "unlock_costs" : 27000,
+  "making_costs" : 155,
+  "required_points" : 14000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Ankh",
+  "online" : false,
+  "release_date" : {
+    "year" : 2008,
+    "month" : 5
+  },
+  "unlock_costs" : 42000,
+  "making_costs" : 155,
+  "required_points" : 13500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Mugen",
+  "online" : false,
+  "release_date" : {
+    "year" : 2003,
+    "month" : 2
+  },
+  "unlock_costs" : 41000,
+  "making_costs" : 53,
+  "required_points" : 5100,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Raystar",
+  "online" : false,
+  "release_date" : {
+    "year" : 1988,
+    "month" : 6
+  },
+  "unlock_costs" : 20000,
+  "making_costs" : 39,
+  "required_points" : 3750,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Biivo",
+  "online" : false,
+  "release_date" : {
+    "year" : 2002,
+    "month" : 8
+  },
+  "unlock_costs" : 36000,
+  "making_costs" : 46,
+  "required_points" : 2800,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Serene",
+  "online" : false,
+  "release_date" : {
+    "year" : 2006,
+    "month" : 3
+  },
+  "unlock_costs" : 38000,
+  "making_costs" : 68,
+  "required_points" : 4900,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Orion",
+  "online" : false,
+  "release_date" : {
+    "year" : 1992,
+    "month" : 2
+  },
+  "unlock_costs" : 29000,
+  "making_costs" : 43,
+  "required_points" : 3800,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Tomita",
+  "online" : false,
+  "release_date" : {
+    "year" : 1996,
+    "month" : 1
+  },
+  "unlock_costs" : 35000,
+  "making_costs" : 40,
+  "required_points" : 4000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Kuiper",
+  "online" : false,
+  "release_date" : {
+    "year" : 2012,
+    "month" : 1
+  },
+  "unlock_costs" : 21000,
+  "making_costs" : 150,
+  "required_points" : 13000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Jehuty",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 6
+  },
+  "unlock_costs" : 21000,
+  "making_costs" : 160,
+  "required_points" : 28000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Cassiopeia",
+  "online" : false,
+  "release_date" : {
+    "year" : 1995,
+    "month" : 9
+  },
+  "unlock_costs" : 30000,
+  "making_costs" : 42,
+  "required_points" : 3650,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Youkan",
+  "online" : false,
+  "release_date" : {
+    "year" : 1986,
+    "month" : 3
+  },
+  "unlock_costs" : 17000,
+  "making_costs" : 40,
+  "required_points" : 3200,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Midway",
+  "online" : false,
+  "release_date" : {
+    "year" : 2000,
+    "month" : 7
+  },
+  "unlock_costs" : 39000,
+  "making_costs" : 49,
+  "required_points" : 2800,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Ceres",
+  "online" : false,
+  "release_date" : {
+    "year" : 2012,
+    "month" : 2
+  },
+  "unlock_costs" : 35000,
+  "making_costs" : 130,
+  "required_points" : 12500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 8,
+  "compatibility" : 2,
+  "type" : "Case"
+}, {
+  "name" : "Microvision",
+  "online" : false,
+  "release_date" : {
+    "year" : 1978,
+    "month" : 2
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 100,
+  "required_points" : 3000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Electron",
+  "online" : false,
+  "release_date" : {
+    "year" : 1980,
+    "month" : 5
+  },
+  "unlock_costs" : 10000,
+  "making_costs" : 120,
+  "required_points" : 2000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "KamoBoy",
+  "online" : false,
+  "release_date" : {
+    "year" : 1988,
+    "month" : 4
+  },
+  "unlock_costs" : 12000,
+  "making_costs" : 100,
+  "required_points" : 2000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 3,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "NuroCrane",
+  "online" : false,
+  "release_date" : {
+    "year" : 1998,
+    "month" : 7
+  },
+  "unlock_costs" : 25000,
+  "making_costs" : 130,
+  "required_points" : 4000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Seer",
+  "online" : false,
+  "release_date" : {
+    "year" : 1999,
+    "month" : 1
+  },
+  "unlock_costs" : 30000,
+  "making_costs" : 120,
+  "required_points" : 3000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 4,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Playnoo",
+  "online" : false,
+  "release_date" : {
+    "year" : 2003,
+    "month" : 5
+  },
+  "unlock_costs" : 30000,
+  "making_costs" : 140,
+  "required_points" : 5000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 6,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Antares",
+  "online" : false,
+  "release_date" : {
+    "year" : 2002,
+    "month" : 9
+  },
+  "unlock_costs" : 25000,
+  "making_costs" : 130,
+  "required_points" : 2500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Shyft",
+  "online" : false,
+  "release_date" : {
+    "year" : 2001,
+    "month" : 4
+  },
+  "unlock_costs" : 15000,
+  "making_costs" : 130,
+  "required_points" : 3000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 5,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "BeanZ",
+  "online" : false,
+  "release_date" : {
+    "year" : 2011,
+    "month" : 1
+  },
+  "unlock_costs" : 30000,
+  "making_costs" : 150,
+  "required_points" : 4000,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 1,
+  "type" : "Case"
+}, {
+  "name" : "Fusuma",
+  "online" : false,
+  "release_date" : {
+    "year" : 2014,
+    "month" : 2
+  },
+  "unlock_costs" : 28000,
+  "making_costs" : 145,
+  "required_points" : 4500,
+  "gpu" : 0,
+  "cpu" : 0,
+  "generation" : 7,
+  "compatibility" : 1,
+  "type" : "Case"
+}
+]

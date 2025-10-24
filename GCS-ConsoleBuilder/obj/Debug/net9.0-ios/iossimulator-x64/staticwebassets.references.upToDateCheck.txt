@@ -1,0 +1,1 @@
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder.Shared\obj\Debug\net9.0\staticwebassets.build.json

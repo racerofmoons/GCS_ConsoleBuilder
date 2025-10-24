@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder.Shared\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\GCS-ConsoleBuilder.Shared.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GCS-ConsoleBuilder.Shared.vkse1uapi4.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder.Shared\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder.Shared\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder.Shared\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jerot\\source\\repos\\GCS-ConsoleBuilder\\GCS-ConsoleBuilder.Shared\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.GCS-ConsoleBuilder.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.GCS-ConsoleBuilder.Shared.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.GCS-ConsoleBuilder.Shared.props",
+      "PackagePath": "build\\GCS-ConsoleBuilder.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.GCS-ConsoleBuilder.Shared.props",
+      "PackagePath": "buildMultiTargeting\\GCS-ConsoleBuilder.Shared.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.GCS-ConsoleBuilder.Shared.props",
+      "PackagePath": "buildTransitive\\GCS-ConsoleBuilder.Shared.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

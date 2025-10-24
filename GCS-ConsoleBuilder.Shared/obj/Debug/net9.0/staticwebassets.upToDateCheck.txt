@@ -1,0 +1,7 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder.Shared\wwwroot\bootstrap\bootstrap.min.css.map
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder.Shared\wwwroot\bootstrap\bootstrap.min.css
+C:\Users\jerot\source\repos\GCS-ConsoleBuilder\GCS-ConsoleBuilder.Shared\wwwroot\app.css

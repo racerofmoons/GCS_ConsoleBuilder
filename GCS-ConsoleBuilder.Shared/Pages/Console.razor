@@ -1,0 +1,296 @@
+﻿@page "/console"
+@using GCS_ConsoleBuilder.Shared.Models
+@using GCS_ConsoleBuilder.Shared.Services
+@inject ComponentLogic logic
+@inject SaveService saveService
+@inject ToastService ToastService
+@inject IFormFactor formFactor
+
+<PageTitle>Console</PageTitle>
+
+<h2>Console Builder</h2>
+
+<div class="container-fluid">
+    <div class="row">
+        <!-- Left Column: Dropdowns -->
+        <div class="col-md-6">
+            <div class="row mb-4">
+                <div class="col">
+                    <label>Processor (Required)</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedCPU) @ComponentLogic.FormatOnline(logic.selectedCPU)</small>
+                    <select class="form-select" @bind="logic.selectedCPUName" @oninput="TriggerUpdate">
+                        <option value="">Select CPU</option>
+                        @foreach (var cpu in logic.cpus)
+                        {
+                            <option value="@cpu.name">@logic.FormatComponentOption(cpu)</option>
+                        }
+                    </select>
+                </div>
+                <div class="col">
+                    <label>Memory (Required)</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedMemory)</small>
+                    <select class="form-select" @bind="logic.selectedMemoryName" @oninput="TriggerUpdate">
+                        <option>Select Memory</option>
+                        @foreach (var memory in logic.memory)
+                        {
+                            <option value="@memory.name">@logic.FormatComponentOption(memory)</option>
+                        }
+                    </select>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col">
+                    <label>Graphics</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedGPU)</small>
+                    <select class="form-select" @bind="logic.selectedGPUName" @oninput="TriggerUpdate">
+                        <option value="">Select GPU</option>
+                        @foreach (var gpu in logic.gpus)
+                        {
+                            <option value="@gpu.name">@logic.FormatComponentOption(gpu)</option>
+                        }
+                    </select>
+                </div>
+                <div class="col">
+                    <label>Cartridge (Required)</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedCartridge)</small>
+                    <select class="form-select" @bind="logic.selectedCartridgeName" @oninput="TriggerUpdate">
+                        <option value="">Select Cartridge</option>
+                        @foreach (var cartridge in logic.cartridges)
+                        {
+                            <option value="@cartridge.name">@logic.FormatComponentOption(cartridge)</option>
+                        }
+                    </select>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col">
+                    <label>Storage</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedStorage)</small>
+                    <select class="form-select" @bind="logic.selectedStorageName" @oninput="TriggerUpdate">
+                        <option value="">Select Storage</option>
+                        @foreach (var storage in logic.storage)
+                        {
+                            <option value="@storage.name">@logic.FormatComponentOption(storage)</option>
+                        }
+                    </select>
+                </div>
+                <div class="col">
+                    <label>Controller</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedController)</small>
+                    <select class="form-select" @bind="logic.selectedControllerName" @oninput="TriggerUpdate">
+                        <option value="">Select Controller</option>
+                        @foreach (var controller in logic.controllers)
+                        {
+                            <option value="@controller.name">@logic.FormatComponentOption(controller)</option>
+                        }
+                    </select>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col">
+                    <label>Case</label>
+                    <br />
+                    <small class="text-muted">@ComponentLogic.FormatSubtext(logic.selectedCase)</small>
+                    <select class="form-select" @bind="logic.selectedCaseName" @oninput="TriggerUpdate">
+                        <option value="">Select Case</option>
+                        @foreach (var box in logic.cases)
+                        {
+                            <option value="@box.name">@logic.FormatComponentOption(box)</option>
+                        }
+                    </select>
+                </div>
+                <div class="col"><!-- Empty column to match width --></div>
+            </div>
+        </div>
+
+        <!-- Right Column: Console Properties -->
+        <div class="col-md-6">
+            <!-- Console Properties -->
+            <div class="card" style="max-width: 100%; width: 100%">
+                <div class="card-header">Console Properties</div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col"><strong>Compute </strong>@logic.CurrentComputeTotal</div>
+                        <div class="col"><strong>Generation</strong> @logic.CurrentGeneration</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>Graphics </strong>@logic.CurrentGraphicsTotal</div>
+                        <div class="col"><strong>Unlock Cost </strong>@ComponentLogic.FormatAsK(logic.CurrentUnlockTotal)</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>@ComponentLogic.FormatOnline(logic.selectedCPU)</strong></div>
+                        <div class="col"><strong>Development </strong>@ComponentLogic.FormatAsK(@logic.CurrentDevelopment)</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong>Available</strong> @ComponentLogic.FormatDate(logic.CurrentReleaseDate)</div>
+                        <div class="col"><strong>Manf. Cost </strong>@ComponentLogic.FormatAsK(@logic.CurrentManfCost)</div>
+                    </div>
+                    <div class="row">
+                        <div class="col"><strong></strong></div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col d-flex">
+                            <input class="form-control name-input" placeholder="Enter build name"
+                                   @bind="favoriteName" />
+                            <button class="btn name-button ms-2"
+                                    title="Random Name"
+                                    @onclick="GenerateRandomName">
+                                🎲
+                            </button>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col d-flex gap-2">
+                            <button class="btn btn-outline-primary w-50 rounded-pill"
+                                    @onclick="AddToFavorites">
+                                Add to Favorites
+                            </button>
+                            @if (string.Equals(formFactor.GetFormFactor(), "WebAssembly", StringComparison.OrdinalIgnoreCase))
+                            {
+                                <button class="btn btn-outline-success w-50 rounded-pill"
+                                        @onclick="SaveFavoritesToFile">
+                                    Save Favorites to File
+                                </button>
+                            }
+                            <button class="btn btn-outline-danger w-50 rounded-pill"
+                                     @onclick="ClearDesign">
+                                Clear Design
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+
+    protected override async Task OnInitializedAsync()
+    {
+        await logic.OnInitializedAsync(new[] { 0, 2 }); // for list filter {0, 2} == console, {0, 1} == handheld
+    }
+    private void TriggerUpdate()
+    {
+        logic.ComponentCollector(
+            logic.selectedCPU,
+            logic.selectedMemory,
+            logic.selectedGPU,
+            logic.selectedCartridge,
+            logic.selectedStorage,
+            logic.selectedCase,
+            logic.selectedController,
+            logic.selectedScreen);
+        StateHasChanged();
+    }
+    private System.Timers.Timer? updateTimer;
+
+    protected override void OnInitialized()
+    {
+        updateTimer = new System.Timers.Timer(100);
+        updateTimer.Elapsed += (_, _) =>
+        {
+            InvokeAsync(() =>
+            {
+                TriggerUpdate();
+                StateHasChanged();
+            });
+        };
+        updateTimer.Start();
+    }
+
+    public void Dispose()
+    {
+        updateTimer?.Stop();
+        updateTimer?.Dispose();
+    }
+    private string favoriteName = string.Empty;
+
+    private async Task AddToFavorites()
+    {
+        var missing = saveService.ValidateConsole(
+            formFactor.GetFormFactor(),
+            logic.selectedCPUName,
+            logic.selectedMemoryName,
+            logic.selectedCartridgeName,
+            logic.selectedScreenName);
+
+        if (missing.Count > 0)
+        {
+            var message = string.Join("<br/>", missing);
+            ToastService.ShowToast(message);
+            return;
+        }
+
+        if (string.IsNullOrWhiteSpace(favoriteName))
+        {
+            ToastService.ShowToast("Please enter a name for your build.");
+            return;
+        }
+
+        saveService.AddFavorite(
+            type: "console",
+            cpu: logic.selectedCPUName,
+            memory: logic.selectedMemoryName,
+            gpu: logic.selectedGPUName,
+            cartridge: logic.selectedCartridgeName,
+            storage: logic.selectedStorageName,
+            box: logic.selectedCaseName,
+            controller: logic.selectedControllerName,
+            screen: "none",
+            name: favoriteName
+        );
+
+        if (!string.Equals(formFactor.GetFormFactor(), "WebAssembly", StringComparison.OrdinalIgnoreCase))
+        {
+            await saveService.SaveToFileAsync();
+            ToastService.ShowToast("Saved to favorites!");
+        }
+
+        favoriteName = string.Empty; // clear after save
+    }
+
+    private async Task SaveFavoritesToFile()
+    {
+        await saveService.SaveToFileAsync();
+    }
+    private void ClearDesign()
+    {
+        logic.selectedCPUName = string.Empty;
+        logic.selectedMemoryName = string.Empty;
+        logic.selectedGPUName = string.Empty;
+        logic.selectedCartridgeName = string.Empty;
+        logic.selectedStorageName = string.Empty;
+        logic.selectedCaseName = string.Empty;
+        logic.selectedControllerName = string.Empty;
+        logic.selectedScreenName = string.Empty;
+
+        logic.ComponentCollector(
+            logic.selectedCPU,
+            logic.selectedMemory,
+            logic.selectedGPU,
+            logic.selectedCartridge,
+            logic.selectedStorage,
+            logic.selectedCase,
+            logic.selectedController,
+            logic.selectedScreen);
+
+        StateHasChanged();
+    }
+    private void GenerateRandomName()
+    {
+        var raw = SaveService.NameGenerator.GetRandomName();
+        favoriteName = raw;
+    }
+
+}
